@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <header class="chat-header">
+            <h1>🤖 AI Chat Assistant</h1>
+            <p>Your personal AI assistant</p>
+        </header>
+
+        <main class="chat-box" id="chatBox">
+            <div class="message bot-message">
+                Hello! 👋 Welcome to AI Chat Assistant.
+                How can I help you today?
+            </div>
+        </main>
+
+        <div class="chat-input-area">
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Type your message..."
+                autocomplete="off"
+            >
+
+            <button onclick="clearChat()">Clear Chat</button>
+
+            <button id="sendBtn">Send</button>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
